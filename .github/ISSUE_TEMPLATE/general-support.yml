@@ -1,7 +1,7 @@
-name: Field Support Request
-description: Request help from the engineering team
+name: General Support
+description: Request help from the R&D team
 title: "[Support] "
-labels: ["general-support", "support-request", "needs-triage"]
+labels: ["general-support", "support-request"]
 body:
   - type: markdown
     attributes:
