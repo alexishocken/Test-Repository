@@ -76,3 +76,12 @@ body:
     attributes:
       value: |
         Please address this issue as soon as possible to minimize the impact on our customers.
+
+  - type: input
+    id: email
+    attributes:
+      label: Email
+      description: Best email to reach you about this request.
+      placeholder: name@ionq.co
+    validations:
+      required: true
