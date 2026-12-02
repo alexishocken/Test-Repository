@@ -2,6 +2,8 @@ name: Field Notes
 description: Share observations from the field to help inform future R&D priorities
 title: "[Field Note] "
 labels: ["field-notes", "support-request"]
+assignees:
+  - alexishocken
 body:
   - type: markdown
     attributes:
