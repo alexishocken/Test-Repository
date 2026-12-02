@@ -52,3 +52,12 @@ body:
       description: Attach any relevant documents or files that provide additional context or details about the request. You can drag and drop files into this box.
     validations:
       required: false
+
+  - type: input
+    id: email
+    attributes:
+      label: Email
+      description: Best email to reach you about this request.
+      placeholder: name@ionq.co
+    validations:
+      required: true
