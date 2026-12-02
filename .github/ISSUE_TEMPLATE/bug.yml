@@ -1,0 +1,78 @@
+name: Bug Report
+description: Something is broken or behaving unexpectedly
+title: "[Bug] "
+labels: ["bug", "support-request", "needs-triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting a bug. Please fill in as much detail as you can.
+        **Do not paste passwords, API keys, or customer PII** into this form.
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Description
+      description: Summarize the bug and who it is affecting.
+      value: "We have identified a bug in [Software Name], which is impacting [customer name]."
+    validations:
+      required: true
+
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to Reproduce
+      description: List the steps needed to trigger the bug.
+      value: |
+        * [Step 1]
+        * [Step 2]
+        * [Step 3]
+        * [Step 4]
+    validations:
+      required: true
+
+  - type: textarea
+    id: actual
+    attributes:
+      label: Actual Behavior
+      description: Describe the issue in detail, including what is happening and where.
+    validations:
+      required: true
+
+  - type: textarea
+    id: expected
+    attributes:
+      label: Expected Behavior
+      description: Describe what should be happening instead.
+    validations:
+      required: true
+
+  - type: textarea
+    id: customers
+    attributes:
+      label: Customer(s) Impacted
+      description: Which customers are impacted by this issue, and what is the potential business impact?
+    validations:
+      required: true
+
+  - type: input
+    id: component
+    attributes:
+      label: Part of the Software Impacted
+      description: Which part of the software is affected by the bug?
+      placeholder: e.g. Login, Dashboard
+    validations:
+      required: true
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Attachments
+      description: Add any relevant screenshots or log files to help identify the issue. You can drag and drop files into this box.
+    validations:
+      required: false
+
+  - type: markdown
+    attributes:
+      value: |
+        Please address this issue as soon as possible to minimize the impact on our customers.
