@@ -1,14 +1,21 @@
-name: General Support Request
+name: Field Support Request
 description: Request help from the engineering team
 title: "[Support] "
-labels: ["support-request", "needs-triage"]
+labels: ["general-support", "support-request", "needs-triage"]
 body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to request help from the engineering team.
+        **Do not paste passwords, API keys, or customer PII** into this form.
+
   - type: input
     id: customer
     attributes:
-      label: Customer / Site
+      label: Customer
     validations:
       required: true
+
   - type: dropdown
     id: urgency
     attributes:
@@ -20,23 +27,43 @@ body:
         - Critical - outage
     validations:
       required: true
-  - type: input
-    id: version
+
+  - type: dropdown
+    id: customer_stage
     attributes:
-      label: Product / version affected
-  - type: textarea
-    id: description
-    attributes:
-      label: What's happening?
-      description: Include what you expected vs. what you saw.
+      label: Customer Stage
+      options:
+        - Exploratory
+        - Mature
     validations:
       required: true
+
   - type: textarea
-    id: repro
+    id: issue
     attributes:
-      label: Steps to reproduce / logs
-      render: shell
+      label: What is the issue?
+    validations:
+      required: true
+
+  - type: textarea
+    id: tried
+    attributes:
+      label: What has FE already tried?
+    validations:
+      required: true
+
+  - type: textarea
+    id: rd_goals
+    attributes:
+      label: How does this tie to R&D goals?
+    validations:
+      required: true
+
   - type: input
-    id: contact
+    id: email
     attributes:
-      label: Best contact (Slack / email)
+      label: Email
+      description: Best email to reach you about this request.
+      placeholder: name@company.com
+    validations:
+      required: true
