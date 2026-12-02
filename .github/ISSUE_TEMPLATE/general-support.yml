@@ -2,6 +2,8 @@ name: General Support
 description: Request help from the R&D team
 title: "[Support] "
 labels: ["general-support", "support-request"]
+assignees:
+  - alexishocken
 body:
   - type: markdown
     attributes:
