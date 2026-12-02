@@ -1,0 +1,42 @@
+name: Field Support Request
+description: Request help from the engineering team
+title: "[Support] "
+labels: ["support-request", "needs-triage"]
+body:
+  - type: input
+    id: customer
+    attributes:
+      label: Customer / Site
+    validations:
+      required: true
+  - type: dropdown
+    id: urgency
+    attributes:
+      label: Urgency
+      options:
+        - Low - question
+        - Medium - degraded
+        - High - customer blocked
+        - Critical - outage
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: Product / version affected
+  - type: textarea
+    id: description
+    attributes:
+      label: What's happening?
+      description: Include what you expected vs. what you saw.
+    validations:
+      required: true
+  - type: textarea
+    id: repro
+    attributes:
+      label: Steps to reproduce / logs
+      render: shell
+  - type: input
+    id: contact
+    attributes:
+      label: Best contact (Slack / email)
