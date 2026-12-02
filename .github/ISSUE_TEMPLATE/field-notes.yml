@@ -1,0 +1,54 @@
+name: Field Notes
+description: Share observations from the field to help inform future R&D priorities
+title: "[Field Note] "
+labels: ["field-notes", "support-request"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Use this form to share feature requests and observations from the field.
+        **Do not paste passwords, API keys, or customer PII** into this form.
+
+  - type: textarea
+    id: feature_description
+    attributes:
+      label: Feature Description
+      description: A brief description of the requested feature or functionality.
+    validations:
+      required: true
+
+  - type: textarea
+    id: purpose_benefit
+    attributes:
+      label: Purpose/Benefit
+      description: Explain why this feature is needed and what benefits it would bring to users or the organization.
+    validations:
+      required: true
+
+  - type: input
+    id: project_end_user
+    attributes:
+      label: Project/End User
+      description: Indicate the project or end user that would benefit from the feature.
+    validations:
+      required: true
+
+  - type: dropdown
+    id: priority
+    attributes:
+      label: Priority
+      description: Set the priority level for this feature request.
+      options:
+        - High
+        - Medium
+        - Low
+    validations:
+      required: true
+
+  - type: textarea
+    id: attachments
+    attributes:
+      label: Attachments
+      description: Attach any relevant documents or files that provide additional context or details about the request. You can drag and drop files into this box.
+    validations:
+      required: false
