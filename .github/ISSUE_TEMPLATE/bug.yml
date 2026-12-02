@@ -2,6 +2,8 @@ name: Bug Report
 description: Something is broken or behaving unexpectedly
 title: "[Bug] "
 labels: ["bug", "support-request", "needs-triage"]
+assignees:
+  - alexishocken
 body:
   - type: markdown
     attributes:
