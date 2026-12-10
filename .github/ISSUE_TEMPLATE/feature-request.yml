@@ -1,7 +1,7 @@
-name: Field Notes
+name: Feature Request
 description: Share observations from the field to help inform future R&D priorities
-title: "[Field Note] "
-labels: ["field-notes", "support-request"]
+title: "[Feature Request] "
+labels: ["feature-request", "support-request"]
 assignees:
   - alexishocken
 body:
